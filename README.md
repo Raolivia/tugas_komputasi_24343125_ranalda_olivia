@@ -1,0 +1,1 @@
+# tugas_komputasi_24343125_ranalda_olivia
